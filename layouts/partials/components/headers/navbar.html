@@ -5,12 +5,12 @@
 {{ $highlight_active_link := site.Params.header.navbar.highlight_active_link | default true }}
 {{ $show_current_language := site.Params.header.navbar.show_language | default false }}
 
-{{/* Get site logo. */}}
+{{/* Get header logo. */}}
 {{ $show_logo := site.Params.header.navbar.show_logo | default true }}
-{{ $has_logo := fileExists "assets/media/logo.png" | or (fileExists "assets/media/logo.svg") }}
+{{ $has_logo := fileExists "assets/media/headerlogo.png" }}
 {{ $logo := "" }}
 {{ if $has_logo }}
-  {{ $logo = (partial "blox-core/functions/get_logo" (dict "constraint" "max_height" "size" 70)) }}
+  {{ $logo = (resources.Get "media/headerlogo.png").Resize "x70" }}
 {{ end }}
 
 <header>
@@ -27,11 +27,6 @@
           {{- else -}}
             {{- site.Title -}}
           {{- end -}}
-        </a> 
-      </div>
-      <div class="d-none d-lg-inline-flex">
-        <a class="navbar-brand" href="{{ site.Home.RelPermalink }}">
-          {{- site.Title -}}
         </a> 
       </div>
       {{end}}
@@ -53,11 +48,6 @@
         {{- else -}}
           {{- site.Title -}}
         {{- end -}}
-        </a>
-      </div>
-      <div class="navbar-brand-mobile-wrapper d-inline-flex d-lg-none">
-        <a class="navbar-brand" href="{{ site.Home.RelPermalink }}">
-          {{- site.Title -}}
         </a>
       </div>
       {{end}}
