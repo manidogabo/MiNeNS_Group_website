@@ -28,9 +28,13 @@ main:
     url: publication
     weight: 50
 
+  - name: news
+    url: news
+    weight: 60
+
   - name: manual
     url: doc
-    weight: 60
+    weight: 70
 
   - name: contact
     url: contact

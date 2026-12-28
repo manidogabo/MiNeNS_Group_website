@@ -1,7 +1,8 @@
 ---
-draft: true
-title: Latest News
+title: news
+date: 2026-28-12
 
+type: landing
 # Listing view
 view: compact
 
