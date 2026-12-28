@@ -16,8 +16,8 @@ main:
   #   url: research
   #   weight: 30
 
-  - name: People
-     url: people
+  - name: Projects
+     url: projects
      weight: 30
     
   - name: people
