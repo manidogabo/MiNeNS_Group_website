@@ -1,14 +1,14 @@
 ---
 # Display name
-title: Adela Qiu
+title: Rohit Velankar
 
 # Full name (for SEO)
-first_name: Adela
-last_name: Qiu
+first_name: Rohit
+last_name: Velankar
 
 # Username (this should match the folder name)
 authors:
-  - adela
+  - rohit
 
 # Is this the primary user of the site?
 superuser: false
@@ -18,22 +18,22 @@ role: Undergrad Researcher
 
 # Organizations/Affiliations
 organizations:
-  - name: Carnegie Mellon University
+  - name: University of Pittsburgh
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
-bio: Adela is an undergraduate student studying Chemical Engineering at Carnegie Mellon University.
+bio: TBD
 
 interests:
-  - Fluid and Solid Mechanics
-  - Craft
-  - Design
+  - TBD
+  - TBD
+  - TBD
 
 education:
   courses:
-    - course: BSc in Chemical Engineering 
-      institution: Carnegie Mellon University
-      year: 2028
+    - course: BS in Material Engineering  (Minor in  Architecture-Design)
+      institution: University of Pittsburgh
+      year: 2029
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -70,6 +70,4 @@ user_groups:
   - Undergrad Students
 ---
 
-Adela is an undergraduate student studying Chemical Engineering at Carnegie Mellon University. 
-She joined the MInEnS Lab in Fall 2024, where she is exploring the intersection of design and craft, with a focus on beadwork structures.
-She received a Small Undergraduate Research Grant for Spring 2025 where she designed an assitive wearable glove using beadwork.
+Write Description here
