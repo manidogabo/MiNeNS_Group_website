@@ -10,12 +10,12 @@
 {{ $has_logo := fileExists "assets/media/headerlogo.png" }}
 {{ $logo := "" }}
 {{ if $has_logo }}
-  {{ $logo = (resources.Get "media/headerlogo.png").Resize "x70" }}
+  {{ $logo = (resources.Get "media/headerlogo.png").Resize "x140" }}
 {{ end }}
 
 <header>
   <nav class="navbar navbar-expand-lg navbar-light compensate-for-scrollbar" id="navbar-main">
-    <div class="container-xl">
+    <div class="container-fluid">
 
       {{if $show_logo}}
       <div class="d-none d-lg-inline-flex">

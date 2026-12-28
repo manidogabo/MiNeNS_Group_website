@@ -85,3 +85,14 @@
 .docs-toc {
   text-align: left;
 }
+
+
+//adding a shorter header
+@media (min-width: 992px) {
+  #navbar-main {
+    height: 50px;
+  }
+  #navbar-main .navbar-brand img {
+    max-height: 40px;
+  }
+}
