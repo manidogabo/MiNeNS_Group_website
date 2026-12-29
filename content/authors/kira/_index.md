@@ -42,7 +42,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:aalee2@andrew.cmu.edu'
+    link: 'mailto:kmarr@andrew.cmu.edu'
   # - icon: envelope
   #   icon_pack: fas
   #   link: 'mailto:test@example.org'

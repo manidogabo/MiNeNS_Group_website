@@ -25,13 +25,13 @@ organizations:
 bio: TBD
 
 interests:
-  - TBD
-  - TBD
-  - TBD
+  - Soft Materials,
+  - Architecture
+  - Design
 
 education:
   courses:
-    - course: BS in Material Engineering  (Minor in  Architecture-Design)
+    - course: BS in Materials Science  (Minor in  Architecture-Design)
       institution: University of Pittsburgh
       year: 2029
 
@@ -42,7 +42,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:yaruoq@andrew.cmu.edu'
+    link: 'mailto:rvelanka@andrew.cmu.edu'
   # - icon: envelope
   #   icon_pack: fas
   #   link: 'mailto:test@example.org'
@@ -70,4 +70,4 @@ user_groups:
   - Undergrad Students
 ---
 
-Write Description here
+Rohit is an undergraduate studying Materials Science at the University of Pittsburgh. He started working on laser subtractive manufacturing of soft robots for a high school science fair and joined MInEnS lab in 2026 to continue the project. He previously studied soft material laser shaping and is now working on modeling soft mechanics for actuator design
