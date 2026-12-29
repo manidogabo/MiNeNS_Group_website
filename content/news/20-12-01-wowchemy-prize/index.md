@@ -3,8 +3,9 @@ title: other
 date: 2020-12-01
 tags: 
     - Awards
+summary: Congratulations to Richard Hendricks for winning first place in the Wowchemy Prize.
 ---
-Congratulations to Richard Hendricks for winning first place in the Wowchemy Prize.
+
 
 <!--more-->
 
