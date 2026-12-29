@@ -1,8 +1,8 @@
 ---
 # Display name
-title: project2
+title: Extruded Alginate-Glycerol Filaments
 date: 2026-12-28
 tags:
-  - Metamaterial Design
+  - Soft-Robotics
 ---
 Full project description goes here.
