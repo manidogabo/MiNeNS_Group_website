@@ -1,0 +1,107 @@
+<!-- 
+  This file controls the look of the project hards to be in a honeycomb fomration
+-->
+{{ if eq .Section "projects" }}
+<style>
+/* Honeycomb project cards */
+.wg-portfolio .projects-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  height: auto !important; /* overrides the block's script */
+  padding: 0 10% 17.4% 0; /* room for the overlap and the shifted column */
+}
+.wg-portfolio .project-card.project-item {
+  position: relative !important; /* overrides the block's script */
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  width: 133.34%; /* each card overlaps the next column */
+  margin: 0;
+  pointer-events: none; /* only the hexagon itself is clickable */
+}
+
+/* Hexagon shape. The 2% inset makes the gap between cards. */
+.wg-portfolio .project-card .card {
+  position: relative;
+  aspect-ratio: 2 / 1.732;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #6b8299; /* shown when a project has no image */
+  -webkit-clip-path: polygon(26% 2%, 74% 2%, 98% 50%, 74% 98%, 26% 98%, 2% 50%);
+  clip-path: polygon(26% 2%, 74% 2%, 98% 50%, 74% 98%, 26% 98%, 2% 50%);
+  pointer-events: auto;
+}
+
+/* Desktop: 3 columns, middle column shifts down half a card */
+@media (min-width: 768px) {
+  .wg-portfolio .project-card:nth-child(3n + 2 of :not([style*='display: none'])) .card {
+    transform: translateY(50%);
+  }
+}
+
+/* Phone: 2 columns, right column shifts down half a card */
+@media (max-width: 767.98px) {
+  .wg-portfolio .projects-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 14.28% 24.8% 0;
+  }
+  .wg-portfolio .project-card:nth-child(2n of :not([style*='display: none'])) .card {
+    transform: translateY(50%);
+  }
+  .wg-portfolio .project-card .card-text h4 {
+    font-size: 0.85rem;
+  }
+}
+
+/* Image fills the hexagon */
+.wg-portfolio .project-card .card-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.wg-portfolio .project-card .card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Title sits in the center, over a dark tint */
+.wg-portfolio .project-card .card-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18%;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.45);
+  transition: background 0.2s ease-out;
+}
+.wg-portfolio .project-card .card:hover .card-text {
+  background: rgba(0, 0, 0, 0.2);
+}
+.wg-portfolio .project-card .card-text h4 {
+  margin: 0;
+}
+.wg-portfolio .project-card .card-text h4 a {
+  color: #fff;
+}
+
+/* Makes the whole hexagon clickable */
+.wg-portfolio .project-card .card-text h4 a::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+</style>
+{{ end }}
