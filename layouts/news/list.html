@@ -1,0 +1,133 @@
+{{- define "main" -}}
+{{/* News page: cards with date and title, 3 per row, with year and tag dropdowns. */}}
+
+{{ $items := .RegularPages.ByDate.Reverse }}
+
+{{/* Collect the years and tags in use. */}}
+{{ $years := slice }}
+{{ $tags := slice }}
+{{ range $items }}
+  {{ $years = $years | append (.Date.Format "2006") }}
+  {{ range .Params.tags }}
+    {{ $tags = $tags | append (string .) }}
+  {{ end }}
+{{ end }}
+{{ $years = $years | uniq }}
+{{ $tags = sort ($tags | uniq) }}
+
+<style>
+.news-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+.news-filters select {
+  width: auto;
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* phone: 1 per row */
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+@media (min-width: 768px) {
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* tablet: 2 per row */
+  }
+}
+@media (min-width: 992px) {
+  .news-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* desktop: 3 per row */
+  }
+}
+.news-grid .card-simple {
+  margin: 0;
+}
+.news-grid .article-banner {
+  height: 180px;
+}
+</style>
+
+{{ partial "page_header.html" . }}
+
+<div class="universal-wrapper">
+
+  {{ with .Content }}
+  <div class="article-style">{{ . }}</div>
+  {{ end }}
+
+  <div class="news-filters">
+    <select id="news-year" class="form-control form-control-sm" aria-label="Filter news by year" autocomplete="off">
+      <option value="">All years</option>
+      {{ range $years }}
+      <option value="{{ . }}">{{ . }}</option>
+      {{ end }}
+    </select>
+
+    {{/* The tag dropdown appears once at least one news item has a tag. */}}
+    {{ if $tags }}
+    <select id="news-tag" class="form-control form-control-sm" aria-label="Filter news by tag" autocomplete="off">
+      <option value="">All tags</option>
+      {{ range $tags }}
+      <option value="{{ . }}">{{ . }}</option>
+      {{ end }}
+    </select>
+    {{ end }}
+  </div>
+
+  <div class="news-grid">
+    {{ range $items }}
+    {{ $link := .Params.external_link | default .RelPermalink }}
+    <div class="card-simple news-card" data-year="{{ .Date.Format "2006" }}" data-tags="{{ delimit (.Params.tags | default slice) "|" }}">
+      <div class="article-metadata">
+        <span class="article-date">{{ .Date | time.Format site.Params.locale.date_format }}</span>
+      </div>
+
+      {{ $title := .Title }}
+      {{ $anchor := .Params.image.focal_point | default "Smart" }}
+      {{ with partial "blox-core/functions/get_featured_image.html" . }}
+      {{ $image := .Fill (printf "808x455 %s" $anchor) }}
+      {{ if ne $image.MediaType.SubType "gif" }}{{ $image = $image.Process "webp" }}{{ end }}
+      <a href="{{ $link }}" tabindex="-1" aria-hidden="true">
+        <div class="img-hover-zoom">
+          <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}" class="article-banner" alt="{{ $title }}" loading="lazy">
+        </div>
+      </a>
+      {{ end }}
+
+      <div class="section-subheading article-title mb-1 mt-3">
+        <a href="{{ $link }}">{{ .Title }}</a>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+
+  <p id="news-empty" class="text-center" role="status" hidden>No news matches these filters.</p>
+</div>
+
+<script>
+  (function () {
+    const year = document.getElementById('news-year');
+    const tag = document.getElementById('news-tag'); // missing when no item has tags
+    const cards = document.querySelectorAll('.news-card');
+    const empty = document.getElementById('news-empty');
+
+    function applyFilters() {
+      let shown = 0;
+      cards.forEach(function (card) {
+        const yearMatches = !year.value || card.dataset.year === year.value;
+        const tagMatches = !tag || !tag.value || card.dataset.tags.split('|').includes(tag.value);
+        card.hidden = !(yearMatches && tagMatches);
+        if (!card.hidden) shown++;
+      });
+      empty.hidden = shown > 0;
+    }
+
+    year.addEventListener('change', applyFilters);
+    if (tag) tag.addEventListener('change', applyFilters);
+  })();
+</script>
+
+{{- end -}}
