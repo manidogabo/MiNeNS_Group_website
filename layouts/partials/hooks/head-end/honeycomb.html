@@ -42,7 +42,7 @@
   }
   .wg-portfolio .project-card:nth-child(5n + 2 of :not([style*='display: none'])) .card,
   .wg-portfolio .project-card:nth-child(5n + 4 of :not([style*='display: none'])) .card {
-    transform: translateY(50%);
+    translate: 0 50%;
   }
   .wg-portfolio .project-card .card-text h4 {
     font-size: 0.95rem;
@@ -52,7 +52,7 @@
 /* Tablet: 3 columns, middle column shifts down half a card */
 @media (min-width: 768px) and (max-width: 991.98px) {
   .wg-portfolio .project-card:nth-child(3n + 2 of :not([style*='display: none'])) .card {
-    transform: translateY(50%);
+    translate: 0 50%;
   }
 }
 
@@ -63,7 +63,7 @@
     padding: 0 14.28% 24.8% 0;
   }
   .wg-portfolio .project-card:nth-child(2n of :not([style*='display: none'])) .card {
-    transform: translateY(50%);
+    translate: 0 50%;
   }
   .wg-portfolio .project-card .card-text h4 {
     font-size: 0.85rem;
@@ -97,10 +97,6 @@
   padding: 0 18%;
   text-align: center;
   background: rgba(0, 0, 0, 0.45);
-  transition: background 0.2s ease-out;
-}
-.wg-portfolio .project-card .card:hover .card-text {
-  background: rgba(0, 0, 0, 0.2);
 }
 .wg-portfolio .project-card .card-text h4 {
   margin: 0;
@@ -117,6 +113,28 @@
   left: 0;
   width: 100%;
   height: 100%;
+}
+
+/* Hover: the hexagon grows and its edge glows */
+.wg-portfolio .projects-container {
+  overflow: visible; /* keeps the glow from being cut off */
+}
+.wg-portfolio .project-card.project-item {
+  transition: filter 0.2s ease-out;
+}
+.wg-portfolio .project-card.project-item:hover {
+  filter: drop-shadow(0 0 3px #ffb464) drop-shadow(0 0 10px #ffb464);
+}
+.wg-portfolio .project-card .card {
+  transition: scale 0.2s ease-out;
+}
+.wg-portfolio .project-card .card:hover {
+  scale: 1.08;
+}
+/* Turns off the theme's white fade and link icon */
+.wg-portfolio .project-card .card-image.hover-overlay::before,
+.wg-portfolio .project-card .card-image.hover-overlay::after {
+  display: none;
 }
 </style>
 {{ end }}
