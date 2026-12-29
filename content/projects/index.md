@@ -18,8 +18,8 @@ sections:
       buttons:
         - name: All
           tag: '*'
-        - name: Fibers
-          tag: Fibers
+        - name: Fluid Fabrication
+          tag: Fluid Fabrication
         - name: Soft Materials
           tag: Soft Materials
     design:
