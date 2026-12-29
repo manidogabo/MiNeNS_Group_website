@@ -1,13 +1,20 @@
 ---
-title: news
-date: 2026-28-12
-
+title: News
+date: 2026-12-28
 type: landing
-# Listing view
-view: compact
 
-# Optional banner image (relative to `assets/media/` folder).
-banner:
-  caption: ''
-  image: ''
+sections:
+  - block: collection
+    content:
+      title: News
+      count: 0            # 0 = show all items
+      filters:
+        folders:
+          - news
+      sort_by: Date
+      sort_ascending: false   # newest first
+    design:
+      view: card
+      columns: '3'
+      css_class: news-cards
 ---
