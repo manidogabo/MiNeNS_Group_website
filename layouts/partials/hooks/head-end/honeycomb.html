@@ -40,8 +40,8 @@
     grid-template-columns: repeat(5, minmax(0, 1fr));
     padding: 0 6.25% 10.9% 0;
   }
-  .wg-portfolio .project-card:nth-child(5n + 2 of :not([style*='display: none'])) .card,
-  .wg-portfolio .project-card:nth-child(5n + 4 of :not([style*='display: none'])) .card {
+  .wg-portfolio .project-card:nth-child(5n + 2 of :not(.is-leaving):not([style*='display: none'])) .card,
+  .wg-portfolio .project-card:nth-child(5n + 4 of :not(.is-leaving):not([style*='display: none'])) .card {
     translate: 0 50%;
   }
   .wg-portfolio .project-card .card-text h4 {
@@ -51,7 +51,7 @@
 
 /* Tablet: 3 columns, middle column shifts down half a card */
 @media (min-width: 768px) and (max-width: 991.98px) {
-  .wg-portfolio .project-card:nth-child(3n + 2 of :not([style*='display: none'])) .card {
+  .wg-portfolio .project-card:nth-child(3n + 2 of :not(.is-leaving):not([style*='display: none'])) .card {
     translate: 0 50%;
   }
 }
@@ -62,7 +62,7 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 0 14.28% 24.8% 0;
   }
-  .wg-portfolio .project-card:nth-child(2n of :not([style*='display: none'])) .card {
+  .wg-portfolio .project-card:nth-child(2n of :not(.is-leaving):not([style*='display: none'])) .card {
     translate: 0 50%;
   }
   .wg-portfolio .project-card .card-text h4 {
@@ -136,5 +136,133 @@
 .wg-portfolio .project-card .card-image.hover-overlay::after {
   display: none;
 }
+
+/* A card being filtered out leaves the grid and fades in place */
+.wg-portfolio .project-card.project-item.is-leaving {
+  position: absolute !important;
+}
+.wg-portfolio .project-card.is-leaving .card {
+  pointer-events: none;
+}
 </style>
+<script>
+
+/* Filter buttons. overrides the HugoBlock filter movement.
+   All: every card fades back in first, then the cards move to their original places.
+   Other filters: cards that do not match fade out, and the rest slide together. */
+(function () {
+  var FADE = 300;  // milliseconds
+  var SLIDE = 500; // milliseconds
+
+  // Position inside the grid, including the half-card shift
+  function getPosition(card) {
+    var shifted = getComputedStyle(card.querySelector('.card')).translate !== 'none';
+    return { x: card.offsetLeft, y: card.offsetTop + (shifted ? card.offsetHeight / 2 : 0) };
+  }
+
+  // What the visitor sees right now, even in the middle of an animation
+  function getCurrent(card) {
+    var style = getComputedStyle(card);
+    var leaving = card.classList.contains('is-leaving');
+    var current = leaving ? { x: card.offsetLeft, y: card.offsetTop } : getPosition(card);
+    if (style.translate !== 'none') {
+      var offset = style.translate.split(' ').map(parseFloat);
+      current.x += offset[0];
+      current.y += offset[1] || 0;
+    }
+    current.width = card.offsetWidth;
+    current.opacity = parseFloat(style.opacity);
+    return current;
+  }
+
+  function release(card) {
+    card.classList.remove('is-leaving');
+    ['left', 'top', 'width'].forEach(function (name) { card.style.removeProperty(name); });
+  }
+
+  function applyFilter(cards, filter) {
+    var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var fade = still ? 0 : FADE;
+    var slide = still ? 0 : SLIDE;
+
+    // 1. Record what is on screen, then stop any running animation
+    var before = new Map();
+    cards.forEach(function (card) {
+      if (getComputedStyle(card).display !== 'none') before.set(card, getCurrent(card));
+    });
+    cards.forEach(function (card) {
+      card.getAnimations().forEach(function (animation) {
+        if (animation.id === 'filter') animation.cancel();
+      });
+      release(card);
+    });
+
+    // Show matching cards. Fade out the others where they are.
+    var shown = cards.filter(function (card) { return filter === '*' || card.matches(filter); });
+    cards.forEach(function (card) {
+      var old = before.get(card);
+      if (shown.includes(card)) {
+        card.style.display = '';
+      } else if (!old) {
+        card.style.display = 'none';
+      } else {
+        card.classList.add('is-leaving');
+        card.style.setProperty('left', old.x + 'px', 'important');
+        card.style.setProperty('top', old.y + 'px', 'important');
+        card.style.setProperty('width', old.width + 'px', 'important');
+        var fadeOut = card.animate(
+          [{ opacity: old.opacity }, { opacity: 0 }],
+          { id: 'filter', duration: fade, fill: 'forwards' }
+        );
+        fadeOut.onfinish = function () {
+          card.style.display = 'none';
+          release(card);
+          fadeOut.cancel();
+        };
+      }
+    });
+
+    // 3. Work out where each shown card starts
+    var places = shown.map(getPosition);
+    var staying = shown.filter(function (card) { return before.has(card); });
+    var returning = shown.filter(function (card) { return !before.has(card); });
+    var delay = filter === '*' && returning.length ? fade : 0;
+    var starts = new Map();
+    staying.forEach(function (card) { starts.set(card, before.get(card)); });
+    if (filter === '*') {
+      // Returning cards first appear in the free places after the cards on screen
+      returning.forEach(function (card, i) { starts.set(card, places[staying.length + i]); });
+    }
+
+    // 4. Fade in, then slide into place
+    shown.forEach(function (card, i) {
+      var old = before.get(card);
+      var opacity = old ? old.opacity : 0;
+      if (opacity < 1) {
+        card.animate([{ opacity: opacity }, { opacity: 1 }], { id: 'filter', duration: fade });
+      }
+      var start = starts.get(card);
+      if (!start) return;
+      var x = start.x - places[i].x, y = start.y - places[i].y;
+      if (!x && !y) return;
+      card.animate(
+        [{ translate: x + 'px ' + y + 'px' }, { translate: '0px 0px' }],
+        { id: 'filter', duration: slide, delay: delay, fill: 'backwards', easing: 'ease-in-out' }
+      );
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var button = e.target.closest('.wg-portfolio .project-filters a');
+    if (!button) return;
+    e.preventDefault();
+    e.stopImmediatePropagation(); // keeps the block's own filter script from running too
+    button.parentNode.querySelectorAll('a').forEach(function (other) {
+      other.classList.toggle('active', other === button);
+    });
+    var cards = Array.from(button.closest('.wg-portfolio').querySelectorAll('.project-card'));
+    applyFilter(cards, button.getAttribute('data-filter'));
+  }, true);
+})();
+</script>
 {{ end }}

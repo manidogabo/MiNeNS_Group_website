@@ -18,10 +18,14 @@ sections:
       buttons:
         - name: All
           tag: '*'
-        - name: Fluid Fabrication
-          tag: Fluid Fabrication
-        - name: Soft Materials
-          tag: Soft Materials
+        - name: Soft-Robotics
+          tag: Soft-Robotics
+        - name: Metamaterial Design
+          tag: Metamaterial Design
+        - name: Rapid Manufacturing
+          tag: Rapid Manufacturing
+        - name: Non-Linear Mechanics
+          tag: Non-Linear Mechanics
     design:
       columns: '1'
       view: masonry

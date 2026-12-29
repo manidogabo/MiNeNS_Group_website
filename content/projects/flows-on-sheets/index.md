@@ -3,7 +3,7 @@
 title: Patterning Deposition Flows on Kirigami
 date: 2026-12-28
 tags:
-  - Fluid Fabrication
+  - Rapid Manufacturing
 ---
 
 Full project description goes here.
