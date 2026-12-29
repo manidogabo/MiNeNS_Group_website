@@ -34,8 +34,23 @@
   pointer-events: auto;
 }
 
-/* Desktop: 3 columns, middle column shifts down half a card */
-@media (min-width: 768px) {
+/* Desktop: 5 columns, columns 2 and 4 shift down half a card */
+@media (min-width: 992px) {
+  .wg-portfolio .projects-container {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 0 6.25% 10.9% 0;
+  }
+  .wg-portfolio .project-card:nth-child(5n + 2 of :not([style*='display: none'])) .card,
+  .wg-portfolio .project-card:nth-child(5n + 4 of :not([style*='display: none'])) .card {
+    transform: translateY(50%);
+  }
+  .wg-portfolio .project-card .card-text h4 {
+    font-size: 0.95rem;
+  }
+}
+
+/* Tablet: 3 columns, middle column shifts down half a card */
+@media (min-width: 768px) and (max-width: 991.98px) {
   .wg-portfolio .project-card:nth-child(3n + 2 of :not([style*='display: none'])) .card {
     transform: translateY(50%);
   }
