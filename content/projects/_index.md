@@ -26,7 +26,5 @@ sections:
           tag: Rapid Manufacturing
         - name: Non-Linear Mechanics
           tag: Non-Linear Mechanics
-    design:
-      columns: '1'
-      view: masonry
+
 ---
