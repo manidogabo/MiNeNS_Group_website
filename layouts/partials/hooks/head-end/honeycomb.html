@@ -2,6 +2,9 @@
   This file controls the look of the project hards to be in a honeycomb fomration
 -->
 {{ if eq .Section "projects" }}
+{{/* Site colors, read from `data/themes/my_theme.toml`. */}}
+{{ $light := site.Data.themes.my_theme.light }}
+{{ $dark := site.Data.themes.my_theme.dark }}
 <style>
 /* Honeycomb project cards */
 .wg-portfolio .projects-container {
@@ -28,7 +31,7 @@
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  background: #6b8299; /* shown when a project has no image */
+  background: {{ $light.menu_primary | safeCSS }}; /* shown when a project has no image */
   -webkit-clip-path: polygon(26% 2%, 74% 2%, 98% 50%, 74% 98%, 26% 98%, 2% 50%);
   clip-path: polygon(26% 2%, 74% 2%, 98% 50%, 74% 98%, 26% 98%, 2% 50%);
   pointer-events: auto;
@@ -84,7 +87,7 @@
   object-fit: cover;
 }
 
-/* Title sits in the center, over a dark tint */
+/* Title sits in the center */
 .wg-portfolio .project-card .card-text {
   position: absolute;
   top: 0;
@@ -96,10 +99,15 @@
   justify-content: center;
   padding: 0 18%;
   text-align: center;
+}
+/* Dark tint keeps the title readable over an image */
+.wg-portfolio .project-card .card-image + .card-text {
   background: rgba(0, 0, 0, 0.45);
 }
 .wg-portfolio .project-card .card-text h4 {
   margin: 0;
+  font-weight: normal; /* matches `.article-style h3` in template.scss */
+  font-variant-caps: petite-caps;
 }
 .wg-portfolio .project-card .card-text h4 a {
   color: #fff;
@@ -123,7 +131,7 @@
   transition: filter 0.2s ease-out;
 }
 .wg-portfolio .project-card.project-item:hover {
-  filter: drop-shadow(0 0 3px #ffb464) drop-shadow(0 0 10px #ffb464);
+  filter: drop-shadow(0 0 3px {{ $dark.primary | safeCSS }}) drop-shadow(0 0 10px {{ $dark.primary | safeCSS }});
 }
 .wg-portfolio .project-card .card {
   transition: scale 0.2s ease-out;
@@ -143,6 +151,21 @@
 }
 .wg-portfolio .project-card.is-leaving .card {
   pointer-events: none;
+}
+
+/* Dark theme: navy hexagons and filter buttons, like the news page */
+.dark .wg-portfolio .project-card .card {
+  background: {{ $dark.menu_primary | safeCSS }};
+}
+.dark .wg-portfolio .project-filters .btn.btn-primary {
+  color: #fff;
+  background-color: {{ $dark.menu_primary | safeCSS }} !important; /* overrides the theme's !important */
+  border-color: rgba(255, 255, 255, 0.15);
+}
+.dark .wg-portfolio .project-filters .btn.btn-primary:hover,
+.dark .wg-portfolio .project-filters .btn.btn-primary.active {
+  color: {{ $dark.menu_primary | safeCSS }};
+  background-color: {{ $dark.primary | safeCSS }} !important;
 }
 </style>
 <script>
