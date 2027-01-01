@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Writing | MInEnS Lab</title>
+    <link>http://localhost:1313/doc/writing/</link>
+      <atom:link href="http://localhost:1313/doc/writing/index.xml" rel="self" type="application/rss+xml" />
+    <description>Writing</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sat, 09 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>Writing</title>
+      <link>http://localhost:1313/doc/writing/</link>
+    </image>
+    
+    <item>
+      <title>Writing in vim</title>
+      <link>http://localhost:1313/doc/writing/vimtex/</link>
+      <pubDate>Sat, 09 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/doc/writing/vimtex/</guid>
+      <description>&lt;div class=&#34;alert alert-warning&#34;&gt;
+  &lt;div&gt;
+    &lt;p&gt;This page is still under construction!&lt;/p&gt;
+&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-0&#34;&gt;
+  &lt;summary&gt;To-do&lt;/summary&gt;
+  &lt;p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; flesh out the set-up instuctions
+&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; all the plugins&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; organization of output documents, figures, and other resources&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Below, I document how I accomplish this in my terminal as my primary writing software on Mac.
+I find this environment helps me to write faster and with less distraction than using other LaTeX IDEs.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Dependencies
+&lt;ol&gt;
+&lt;li&gt;Iterm&lt;/li&gt;
+&lt;li&gt;TeXLive&lt;/li&gt;
+&lt;li&gt;Homebrew&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;span style=&#34;color:#F3B26D&#34;&gt;&lt;strong&gt;Steps&lt;/strong&gt;&lt;/span&gt;
+&lt;ol&gt;
+&lt;li&gt;Homebrew
+&lt;ul&gt;
+&lt;li&gt;install&lt;/li&gt;
+&lt;li&gt;add to path .zprofile&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;NeoVim
+&lt;ul&gt;
+&lt;li&gt;install via Homebrew&lt;/li&gt;
+&lt;li&gt;install on Python3 &lt;code&gt;pip3 install pynvim&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Install plugins from vim-plug
+&lt;ul&gt;
+&lt;li&gt;.local/nvim/init.vim&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:PlugInstall&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Configure
+&lt;ul&gt;
+&lt;li&gt;.zshrc&lt;/li&gt;
+&lt;li&gt;.configure/neovim&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;Other tools
+&lt;ol&gt;
+&lt;li&gt;Ranger
+&lt;ul&gt;
+&lt;li&gt;.configure/ranger&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Overleaf&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;Overleaf and Github workflow&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

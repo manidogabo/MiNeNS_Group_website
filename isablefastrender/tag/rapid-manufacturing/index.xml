@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rapid Manufacturing | MInEnS Lab</title>
+    <link>http://localhost:1313/tag/rapid-manufacturing/</link>
+      <atom:link href="http://localhost:1313/tag/rapid-manufacturing/index.xml" rel="self" type="application/rss+xml" />
+    <description>Rapid Manufacturing</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>Rapid Manufacturing</title>
+      <link>http://localhost:1313/tag/rapid-manufacturing/</link>
+    </image>
+    
+    <item>
+      <title>Droplet Patterning on Fiber Networks</title>
+      <link>http://localhost:1313/projects/droplet-patterning/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/droplet-patterning/</guid>
+      <description>&lt;p&gt;Full project description goes here.feds&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Patterning Deposition Flows on Kirigami</title>
+      <link>http://localhost:1313/projects/flows-on-sheets/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/flows-on-sheets/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>MInEnS Lab</title>
+    <link>http://localhost:1313/</link>
+      <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <description>MInEnS Lab</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>MInEnS Lab</title>
+      <link>http://localhost:1313/</link>
+    </image>
+    
+    <item>
+      <title>Writing in vim</title>
+      <link>http://localhost:1313/doc/writing/vimtex/</link>
+      <pubDate>Sat, 09 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/doc/writing/vimtex/</guid>
+      <description>&lt;div class=&#34;alert alert-warning&#34;&gt;
+  &lt;div&gt;
+    &lt;p&gt;This page is still under construction!&lt;/p&gt;
+&lt;details class=&#34;spoiler &#34;  id=&#34;spoiler-0&#34;&gt;
+  &lt;summary&gt;To-do&lt;/summary&gt;
+  &lt;p&gt;&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; flesh out the set-up instuctions
+&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; all the plugins&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; organization of output documents, figures, and other resources&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;/details&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;Below, I document how I accomplish this in my terminal as my primary writing software on Mac.
+I find this environment helps me to write faster and with less distraction than using other LaTeX IDEs.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Dependencies
+&lt;ol&gt;
+&lt;li&gt;Iterm&lt;/li&gt;
+&lt;li&gt;TeXLive&lt;/li&gt;
+&lt;li&gt;Homebrew&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;span style=&#34;color:#F3B26D&#34;&gt;&lt;strong&gt;Steps&lt;/strong&gt;&lt;/span&gt;
+&lt;ol&gt;
+&lt;li&gt;Homebrew
+&lt;ul&gt;
+&lt;li&gt;install&lt;/li&gt;
+&lt;li&gt;add to path .zprofile&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;NeoVim
+&lt;ul&gt;
+&lt;li&gt;install via Homebrew&lt;/li&gt;
+&lt;li&gt;install on Python3 &lt;code&gt;pip3 install pynvim&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Install plugins from vim-plug
+&lt;ul&gt;
+&lt;li&gt;.local/nvim/init.vim&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:PlugInstall&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Configure
+&lt;ul&gt;
+&lt;li&gt;.zshrc&lt;/li&gt;
+&lt;li&gt;.configure/neovim&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;Other tools
+&lt;ol&gt;
+&lt;li&gt;Ranger
+&lt;ul&gt;
+&lt;li&gt;.configure/ranger&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Overleaf&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;Overleaf and Github workflow&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Droplet Patterning on Fiber Networks</title>
+      <link>http://localhost:1313/projects/droplet-patterning/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/droplet-patterning/</guid>
+      <description>&lt;p&gt;Full project description goes here.feds&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Extruded Alginate-Glycerol Filaments</title>
+      <link>http://localhost:1313/projects/extruded-alginate/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/extruded-alginate/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Patterning Deposition Flows on Kirigami</title>
+      <link>http://localhost:1313/projects/flows-on-sheets/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/flows-on-sheets/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>project3</title>
+      <link>http://localhost:1313/projects/project3/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/project3/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>project4</title>
+      <link>http://localhost:1313/projects/project4/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/project4/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Beaded metamaterials</title>
+      <link>http://localhost:1313/publication/dreier-2025-beaded/</link>
+      <pubDate>Mon, 25 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/dreier-2025-beaded/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Emergent behaviors of buckling-driven elasto-active structures</title>
+      <link>http://localhost:1313/publication/xi-2024-emergent/</link>
+      <pubDate>Tue, 16 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/xi-2024-emergent/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Stacked Rayleigh-Taylor instabilities grow drops into soft stalactite-like structures</title>
+      <link>http://localhost:1313/publication/venkateswaran-2024-stacked/</link>
+      <pubDate>Thu, 14 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/venkateswaran-2024-stacked/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Soft deployable structures via core-shell inflatables</title>
+      <link>http://localhost:1313/publication/jones-2023-soft/</link>
+      <pubDate>Mon, 20 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jones-2023-soft/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Contact</title>
+      <link>http://localhost:1313/contact/</link>
+      <pubDate>Mon, 24 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/contact/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>People</title>
+      <link>http://localhost:1313/people/</link>
+      <pubDate>Mon, 24 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/people/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bubble casting soft robotics</title>
+      <link>http://localhost:1313/publication/jones-2021-bubble/</link>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jones-2021-bubble/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jian Yang and Monica Hall Win the Best Paper Award at Wowchemy 2020</title>
+      <link>http://localhost:1313/news/20-12-02-icml-best-paper/</link>
+      <pubDate>Wed, 02 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/20-12-02-icml-best-paper/</guid>
+      <description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus augue non tempor egestas. Proin nisl nunc, dignissim in accumsan dapibus, auctor ullamcorper neque. Quisque at elit felis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean eget elementum odio. Cras interdum eget risus sit amet aliquet. In volutpat, nisl ut fringilla dignissim, arcu nisl suscipit ante, at accumsan sapien nisl eu eros.&lt;/p&gt;
+&lt;p&gt;Sed eu dui nec ligula bibendum dapibus. Nullam imperdiet auctor tortor, vel cursus mauris malesuada non. Quisque ultrices euismod dapibus. Aenean sed gravida risus. Sed nisi tortor, vulputate nec quam non, placerat porta nisl. Nunc varius lobortis urna, condimentum facilisis ipsum molestie eu. Ut molestie eleifend ligula sed dignissim. Duis ut tellus turpis. Praesent tincidunt, nunc sed congue malesuada, mauris enim maximus massa, eget interdum turpis urna et ante. Morbi sem nisl, cursus quis mollis et, interdum luctus augue. Aliquam laoreet, leo et accumsan tincidunt, libero neque aliquet lectus, a ultricies lorem mi a orci.&lt;/p&gt;
+&lt;p&gt;Mauris dapibus sem vel magna convallis laoreet. Donec in venenatis urna, vitae sodales odio. Praesent tortor diam, varius non luctus nec, bibendum vel est. Quisque id sem enim. Maecenas at est leo. Vestibulum tristique pellentesque ex, blandit placerat nunc eleifend sit amet. Fusce eget lectus bibendum, accumsan mi quis, luctus sem. Etiam vitae nulla scelerisque, eleifend odio in, euismod quam. Etiam porta ullamcorper massa, vitae gravida turpis euismod quis. Mauris sodales sem ac ultrices viverra. In placerat ultrices sapien. Suspendisse eu arcu hendrerit, luctus tortor cursus, maximus dolor. Proin et velit et quam gravida dapibus. Donec blandit justo ut consequat tristique.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>other</title>
+      <link>http://localhost:1313/news/20-12-01-wowchemy-prize/</link>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/20-12-01-wowchemy-prize/</guid>
+      <description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus augue non tempor egestas. Proin nisl nunc, dignissim in accumsan dapibus, auctor ullamcorper neque. Quisque at elit felis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean eget elementum odio. Cras interdum eget risus sit amet aliquet. In volutpat, nisl ut fringilla dignissim, arcu nisl suscipit ante, at accumsan sapien nisl eu eros.&lt;/p&gt;
+&lt;p&gt;Sed eu dui nec ligula bibendum dapibus. Nullam imperdiet auctor tortor, vel cursus mauris malesuada non. Quisque ultrices euismod dapibus. Aenean sed gravida risus. Sed nisi tortor, vulputate nec quam non, placerat porta nisl. Nunc varius lobortis urna, condimentum facilisis ipsum molestie eu. Ut molestie eleifend ligula sed dignissim. Duis ut tellus turpis. Praesent tincidunt, nunc sed congue malesuada, mauris enim maximus massa, eget interdum turpis urna et ante. Morbi sem nisl, cursus quis mollis et, interdum luctus augue. Aliquam laoreet, leo et accumsan tincidunt, libero neque aliquet lectus, a ultricies lorem mi a orci.&lt;/p&gt;
+&lt;p&gt;Mauris dapibus sem vel magna convallis laoreet. Donec in venenatis urna, vitae sodales odio. Praesent tortor diam, varius non luctus nec, bibendum vel est. Quisque id sem enim. Maecenas at est leo. Vestibulum tristique pellentesque ex, blandit placerat nunc eleifend sit amet. Fusce eget lectus bibendum, accumsan mi quis, luctus sem. Etiam vitae nulla scelerisque, eleifend odio in, euismod quam. Etiam porta ullamcorper massa, vitae gravida turpis euismod quis. Mauris sodales sem ac ultrices viverra. In placerat ultrices sapien. Suspendisse eu arcu hendrerit, luctus tortor cursus, maximus dolor. Proin et velit et quam gravida dapibus. Donec blandit justo ut consequat tristique.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Richard Hendricks Wins First Place in the Wowchemy Prize</title>
+      <link>http://localhost:1313/news/20-12-01-wowchemy-prize-copy/</link>
+      <pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/news/20-12-01-wowchemy-prize-copy/</guid>
+      <description>&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus augue non tempor egestas. Proin nisl nunc, dignissim in accumsan dapibus, auctor ullamcorper neque. Quisque at elit felis. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean eget elementum odio. Cras interdum eget risus sit amet aliquet. In volutpat, nisl ut fringilla dignissim, arcu nisl suscipit ante, at accumsan sapien nisl eu eros.&lt;/p&gt;
+&lt;p&gt;Sed eu dui nec ligula bibendum dapibus. Nullam imperdiet auctor tortor, vel cursus mauris malesuada non. Quisque ultrices euismod dapibus. Aenean sed gravida risus. Sed nisi tortor, vulputate nec quam non, placerat porta nisl. Nunc varius lobortis urna, condimentum facilisis ipsum molestie eu. Ut molestie eleifend ligula sed dignissim. Duis ut tellus turpis. Praesent tincidunt, nunc sed congue malesuada, mauris enim maximus massa, eget interdum turpis urna et ante. Morbi sem nisl, cursus quis mollis et, interdum luctus augue. Aliquam laoreet, leo et accumsan tincidunt, libero neque aliquet lectus, a ultricies lorem mi a orci.&lt;/p&gt;
+&lt;p&gt;Mauris dapibus sem vel magna convallis laoreet. Donec in venenatis urna, vitae sodales odio. Praesent tortor diam, varius non luctus nec, bibendum vel est. Quisque id sem enim. Maecenas at est leo. Vestibulum tristique pellentesque ex, blandit placerat nunc eleifend sit amet. Fusce eget lectus bibendum, accumsan mi quis, luctus sem. Etiam vitae nulla scelerisque, eleifend odio in, euismod quam. Etiam porta ullamcorper massa, vitae gravida turpis euismod quis. Mauris sodales sem ac ultrices viverra. In placerat ultrices sapien. Suspendisse eu arcu hendrerit, luctus tortor cursus, maximus dolor. Proin et velit et quam gravida dapibus. Donec blandit justo ut consequat tristique.&lt;/p&gt;</description>
+    </item>
+    
+    <item>
+      <title>Deformation and bursting of elastic capsules impacting a rigid wall</title>
+      <link>http://localhost:1313/publication/jambon-2020-deformation/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jambon-2020-deformation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The fingerprint of a flow: Wrinkle patterns in nonuniform coatings on pre-stretched soft foundations</title>
+      <link>http://localhost:1313/publication/schleifer-2019-fingerprint/</link>
+      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/schleifer-2019-fingerprint/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A hierarchical, component based approach to screening properties of soft matter</title>
+      <link>http://localhost:1313/publication/klein-2016-hierarchical/</link>
+      <pubDate>Fri, 01 Jan 2016 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/klein-2016-hierarchical/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>http://localhost:1313/admin/config.yml</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/admin/config.yml</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

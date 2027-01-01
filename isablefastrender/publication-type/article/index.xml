@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>article | MInEnS Lab</title>
+    <link>http://localhost:1313/publication-type/article/</link>
+      <atom:link href="http://localhost:1313/publication-type/article/index.xml" rel="self" type="application/rss+xml" />
+    <description>article</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 14 Mar 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>article</title>
+      <link>http://localhost:1313/publication-type/article/</link>
+    </image>
+    
+    <item>
+      <title>Stacked Rayleigh-Taylor instabilities grow drops into soft stalactite-like structures</title>
+      <link>http://localhost:1313/publication/venkateswaran-2024-stacked/</link>
+      <pubDate>Thu, 14 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/venkateswaran-2024-stacked/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

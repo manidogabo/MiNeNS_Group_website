@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Non-Linear Mechanics | MInEnS Lab</title>
+    <link>http://localhost:1313/tag/non-linear-mechanics/</link>
+      <atom:link href="http://localhost:1313/tag/non-linear-mechanics/index.xml" rel="self" type="application/rss+xml" />
+    <description>Non-Linear Mechanics</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>Non-Linear Mechanics</title>
+      <link>http://localhost:1313/tag/non-linear-mechanics/</link>
+    </image>
+    
+    <item>
+      <title>project4</title>
+      <link>http://localhost:1313/projects/project4/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/project4/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

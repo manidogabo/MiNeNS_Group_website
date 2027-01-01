@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kira Marr | MInEnS Lab</title>
+    <link>http://localhost:1313/people/kira-marr/</link>
+      <atom:link href="http://localhost:1313/people/kira-marr/index.xml" rel="self" type="application/rss+xml" />
+    <description>Kira Marr</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language>
+    <image>
+      <url>http://localhost:1313/people/kira-marr/avatar_hu9b0a76e1b0b3c2b276af74649446e047_2581830_270x270_fill_q75_lanczos_center.jpg</url>
+      <title>Kira Marr</title>
+      <link>http://localhost:1313/people/kira-marr/</link>
+    </image>
+    
+  </channel>
+</rss>

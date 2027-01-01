@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>elasticity | MInEnS Lab</title>
+    <link>http://localhost:1313/tag/elasticity/</link>
+      <atom:link href="http://localhost:1313/tag/elasticity/index.xml" rel="self" type="application/rss+xml" />
+    <description>elasticity</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 16 Apr 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>elasticity</title>
+      <link>http://localhost:1313/tag/elasticity/</link>
+    </image>
+    
+    <item>
+      <title>Emergent behaviors of buckling-driven elasto-active structures</title>
+      <link>http://localhost:1313/publication/xi-2024-emergent/</link>
+      <pubDate>Tue, 16 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/xi-2024-emergent/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Stacked Rayleigh-Taylor instabilities grow drops into soft stalactite-like structures</title>
+      <link>http://localhost:1313/publication/venkateswaran-2024-stacked/</link>
+      <pubDate>Thu, 14 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/venkateswaran-2024-stacked/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Soft deployable structures via core-shell inflatables</title>
+      <link>http://localhost:1313/publication/jones-2023-soft/</link>
+      <pubDate>Mon, 20 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jones-2023-soft/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bubble casting soft robotics</title>
+      <link>http://localhost:1313/publication/jones-2021-bubble/</link>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jones-2021-bubble/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Deformation and bursting of elastic capsules impacting a rigid wall</title>
+      <link>http://localhost:1313/publication/jambon-2020-deformation/</link>
+      <pubDate>Wed, 01 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jambon-2020-deformation/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The fingerprint of a flow: Wrinkle patterns in nonuniform coatings on pre-stretched soft foundations</title>
+      <link>http://localhost:1313/publication/schleifer-2019-fingerprint/</link>
+      <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/schleifer-2019-fingerprint/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

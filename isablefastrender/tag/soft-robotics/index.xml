@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Soft-Robotics | MInEnS Lab</title>
+    <link>http://localhost:1313/tag/soft-robotics/</link>
+      <atom:link href="http://localhost:1313/tag/soft-robotics/index.xml" rel="self" type="application/rss+xml" />
+    <description>Soft-Robotics</description>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/logo.svg</url>
+      <title>Soft-Robotics</title>
+      <link>http://localhost:1313/tag/soft-robotics/</link>
+    </image>
+    
+    <item>
+      <title>Extruded Alginate-Glycerol Filaments</title>
+      <link>http://localhost:1313/projects/extruded-alginate/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/extruded-alginate/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>project3</title>
+      <link>http://localhost:1313/projects/project3/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/project3/</guid>
+      <description>&lt;p&gt;Full project description goes here.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Emergent behaviors of buckling-driven elasto-active structures</title>
+      <link>http://localhost:1313/publication/xi-2024-emergent/</link>
+      <pubDate>Tue, 16 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/xi-2024-emergent/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bubble casting soft robotics</title>
+      <link>http://localhost:1313/publication/jones-2021-bubble/</link>
+      <pubDate>Fri, 01 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/publication/jones-2021-bubble/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
